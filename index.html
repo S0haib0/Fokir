@@ -37,7 +37,7 @@
         <div class="home-content">
           <h3>Hello I'm</h3>
           <h1 class="fcolor">ALEX SMITH</h1>
-          <h2>professional Web</h2>
+          <h2>professional Web <span id="typed-text"></span></h2>
         </div>
       </div>
     </div>
@@ -260,7 +260,15 @@
               src="https://www.youtube.com/embed/uVju5--RqtY"
               title="Envato - Bringing Ideas to Life"
               frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
               referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen
             ></iframe>
@@ -368,5 +376,16 @@
       </div>
     </div>
     <!-- edn footer -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script>
+      var typed = new Typed("#typed-text", {
+        strings: ["Designer", "Developer"],
+        typeSpeed: 100,
+        backSpeed: 60,
+        backDelay: 150,
+        loop: true,
+      });
+    </script>
   </body>
 </html>
